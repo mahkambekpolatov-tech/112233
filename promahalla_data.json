@@ -596,6 +596,830 @@
           "isSenior": false
         }
       ]
+    },
+    "way-548279031": {
+      "houseNumber": "5",
+      "flatsCount": 50,
+      "sector": "2-Sektor",
+      "category": "p2b",
+      "headName": "Xonadon #5 egasi",
+      "address": "Yo‘ldosh-6 massivi, 5-uy",
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "apartments": [
+        {
+          "aptNum": "1",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "2",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "3",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "4",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "5",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "6",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "7",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "8",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "9",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "10",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "11",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "12",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "13",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "14",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "15",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "16",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "17",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "18",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "19",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "20",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "21",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "22",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "23",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "24",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "25",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "26",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "27",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "28",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "29",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "30",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "31",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "32",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "33",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "34",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "35",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "36",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "37",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "38",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "39",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "40",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "41",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "42",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "43",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "44",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "45",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "46",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "47",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "48",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "49",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "50",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        }
+      ]
+    },
+    "way-548279029": {
+      "houseNumber": "5",
+      "flatsCount": 50,
+      "sector": "2-Sektor",
+      "category": "p2b",
+      "headName": "Xonadon #5 egasi",
+      "address": "Yo‘ldosh-6 massivi, 5-uy",
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "apartments": [
+        {
+          "aptNum": "1",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "2",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "3",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "4",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "5",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "6",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "7",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "8",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "9",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "10",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "11",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "12",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "13",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "14",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "15",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "16",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "17",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "18",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "19",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "20",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "21",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "22",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "23",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "24",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "25",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "26",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "27",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "28",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "29",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "30",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "31",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "32",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "33",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "34",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "35",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "36",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "37",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "38",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "39",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "40",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "41",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "42",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "43",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "44",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "45",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "46",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "47",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "48",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "49",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "50",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        }
+      ]
     }
   },
   "hiddenBuildings": [
@@ -1275,6 +2099,2506 @@
     }
   ],
   "families": [
+    {
+      "id": "way-548279029-apt-50",
+      "osmId": "way-548279029",
+      "houseNumber": "5/50",
+      "flatsCount": 1,
+      "headName": "5-uy, 50-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 50-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-49",
+          "name": "5-uy, 50-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-49",
+      "osmId": "way-548279029",
+      "houseNumber": "5/49",
+      "flatsCount": 1,
+      "headName": "5-uy, 49-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 49-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-48",
+          "name": "5-uy, 49-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-48",
+      "osmId": "way-548279029",
+      "houseNumber": "5/48",
+      "flatsCount": 1,
+      "headName": "5-uy, 48-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 48-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-47",
+          "name": "5-uy, 48-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-47",
+      "osmId": "way-548279029",
+      "houseNumber": "5/47",
+      "flatsCount": 1,
+      "headName": "5-uy, 47-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 47-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-46",
+          "name": "5-uy, 47-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-46",
+      "osmId": "way-548279029",
+      "houseNumber": "5/46",
+      "flatsCount": 1,
+      "headName": "5-uy, 46-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 46-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-45",
+          "name": "5-uy, 46-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-45",
+      "osmId": "way-548279029",
+      "houseNumber": "5/45",
+      "flatsCount": 1,
+      "headName": "5-uy, 45-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 45-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-44",
+          "name": "5-uy, 45-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-44",
+      "osmId": "way-548279029",
+      "houseNumber": "5/44",
+      "flatsCount": 1,
+      "headName": "5-uy, 44-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 44-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-43",
+          "name": "5-uy, 44-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-43",
+      "osmId": "way-548279029",
+      "houseNumber": "5/43",
+      "flatsCount": 1,
+      "headName": "5-uy, 43-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 43-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-42",
+          "name": "5-uy, 43-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-42",
+      "osmId": "way-548279029",
+      "houseNumber": "5/42",
+      "flatsCount": 1,
+      "headName": "5-uy, 42-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 42-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-41",
+          "name": "5-uy, 42-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-41",
+      "osmId": "way-548279029",
+      "houseNumber": "5/41",
+      "flatsCount": 1,
+      "headName": "5-uy, 41-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 41-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-40",
+          "name": "5-uy, 41-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-40",
+      "osmId": "way-548279029",
+      "houseNumber": "5/40",
+      "flatsCount": 1,
+      "headName": "5-uy, 40-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 40-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-39",
+          "name": "5-uy, 40-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-39",
+      "osmId": "way-548279029",
+      "houseNumber": "5/39",
+      "flatsCount": 1,
+      "headName": "5-uy, 39-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 39-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-38",
+          "name": "5-uy, 39-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-38",
+      "osmId": "way-548279029",
+      "houseNumber": "5/38",
+      "flatsCount": 1,
+      "headName": "5-uy, 38-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 38-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-37",
+          "name": "5-uy, 38-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-37",
+      "osmId": "way-548279029",
+      "houseNumber": "5/37",
+      "flatsCount": 1,
+      "headName": "5-uy, 37-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 37-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-36",
+          "name": "5-uy, 37-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-36",
+      "osmId": "way-548279029",
+      "houseNumber": "5/36",
+      "flatsCount": 1,
+      "headName": "5-uy, 36-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 36-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-35",
+          "name": "5-uy, 36-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-35",
+      "osmId": "way-548279029",
+      "houseNumber": "5/35",
+      "flatsCount": 1,
+      "headName": "5-uy, 35-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 35-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-34",
+          "name": "5-uy, 35-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-34",
+      "osmId": "way-548279029",
+      "houseNumber": "5/34",
+      "flatsCount": 1,
+      "headName": "5-uy, 34-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 34-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-33",
+          "name": "5-uy, 34-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-33",
+      "osmId": "way-548279029",
+      "houseNumber": "5/33",
+      "flatsCount": 1,
+      "headName": "5-uy, 33-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 33-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-32",
+          "name": "5-uy, 33-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-32",
+      "osmId": "way-548279029",
+      "houseNumber": "5/32",
+      "flatsCount": 1,
+      "headName": "5-uy, 32-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 32-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-31",
+          "name": "5-uy, 32-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-31",
+      "osmId": "way-548279029",
+      "houseNumber": "5/31",
+      "flatsCount": 1,
+      "headName": "5-uy, 31-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 31-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-30",
+          "name": "5-uy, 31-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-30",
+      "osmId": "way-548279029",
+      "houseNumber": "5/30",
+      "flatsCount": 1,
+      "headName": "5-uy, 30-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 30-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-29",
+          "name": "5-uy, 30-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-29",
+      "osmId": "way-548279029",
+      "houseNumber": "5/29",
+      "flatsCount": 1,
+      "headName": "5-uy, 29-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 29-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-28",
+          "name": "5-uy, 29-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-28",
+      "osmId": "way-548279029",
+      "houseNumber": "5/28",
+      "flatsCount": 1,
+      "headName": "5-uy, 28-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 28-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-27",
+          "name": "5-uy, 28-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-27",
+      "osmId": "way-548279029",
+      "houseNumber": "5/27",
+      "flatsCount": 1,
+      "headName": "5-uy, 27-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 27-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-26",
+          "name": "5-uy, 27-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-26",
+      "osmId": "way-548279029",
+      "houseNumber": "5/26",
+      "flatsCount": 1,
+      "headName": "5-uy, 26-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 26-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-25",
+          "name": "5-uy, 26-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-25",
+      "osmId": "way-548279029",
+      "houseNumber": "5/25",
+      "flatsCount": 1,
+      "headName": "5-uy, 25-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 25-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-24",
+          "name": "5-uy, 25-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-24",
+      "osmId": "way-548279029",
+      "houseNumber": "5/24",
+      "flatsCount": 1,
+      "headName": "5-uy, 24-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 24-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-23",
+          "name": "5-uy, 24-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-23",
+      "osmId": "way-548279029",
+      "houseNumber": "5/23",
+      "flatsCount": 1,
+      "headName": "5-uy, 23-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 23-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-22",
+          "name": "5-uy, 23-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-22",
+      "osmId": "way-548279029",
+      "houseNumber": "5/22",
+      "flatsCount": 1,
+      "headName": "5-uy, 22-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 22-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-21",
+          "name": "5-uy, 22-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-21",
+      "osmId": "way-548279029",
+      "houseNumber": "5/21",
+      "flatsCount": 1,
+      "headName": "5-uy, 21-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 21-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-20",
+          "name": "5-uy, 21-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-20",
+      "osmId": "way-548279029",
+      "houseNumber": "5/20",
+      "flatsCount": 1,
+      "headName": "5-uy, 20-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 20-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-19",
+          "name": "5-uy, 20-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-19",
+      "osmId": "way-548279029",
+      "houseNumber": "5/19",
+      "flatsCount": 1,
+      "headName": "5-uy, 19-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 19-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-18",
+          "name": "5-uy, 19-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-18",
+      "osmId": "way-548279029",
+      "houseNumber": "5/18",
+      "flatsCount": 1,
+      "headName": "5-uy, 18-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 18-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-17",
+          "name": "5-uy, 18-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-17",
+      "osmId": "way-548279029",
+      "houseNumber": "5/17",
+      "flatsCount": 1,
+      "headName": "5-uy, 17-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 17-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-16",
+          "name": "5-uy, 17-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-16",
+      "osmId": "way-548279029",
+      "houseNumber": "5/16",
+      "flatsCount": 1,
+      "headName": "5-uy, 16-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 16-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-15",
+          "name": "5-uy, 16-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-15",
+      "osmId": "way-548279029",
+      "houseNumber": "5/15",
+      "flatsCount": 1,
+      "headName": "5-uy, 15-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 15-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-14",
+          "name": "5-uy, 15-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-14",
+      "osmId": "way-548279029",
+      "houseNumber": "5/14",
+      "flatsCount": 1,
+      "headName": "5-uy, 14-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 14-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-13",
+          "name": "5-uy, 14-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-13",
+      "osmId": "way-548279029",
+      "houseNumber": "5/13",
+      "flatsCount": 1,
+      "headName": "5-uy, 13-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 13-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-12",
+          "name": "5-uy, 13-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-12",
+      "osmId": "way-548279029",
+      "houseNumber": "5/12",
+      "flatsCount": 1,
+      "headName": "5-uy, 12-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 12-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-11",
+          "name": "5-uy, 12-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-11",
+      "osmId": "way-548279029",
+      "houseNumber": "5/11",
+      "flatsCount": 1,
+      "headName": "5-uy, 11-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 11-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-10",
+          "name": "5-uy, 11-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-10",
+      "osmId": "way-548279029",
+      "houseNumber": "5/10",
+      "flatsCount": 1,
+      "headName": "5-uy, 10-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 10-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-9",
+          "name": "5-uy, 10-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-9",
+      "osmId": "way-548279029",
+      "houseNumber": "5/9",
+      "flatsCount": 1,
+      "headName": "5-uy, 9-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 9-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-8",
+          "name": "5-uy, 9-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-8",
+      "osmId": "way-548279029",
+      "houseNumber": "5/8",
+      "flatsCount": 1,
+      "headName": "5-uy, 8-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 8-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-7",
+          "name": "5-uy, 8-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-7",
+      "osmId": "way-548279029",
+      "houseNumber": "5/7",
+      "flatsCount": 1,
+      "headName": "5-uy, 7-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 7-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-6",
+          "name": "5-uy, 7-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-6",
+      "osmId": "way-548279029",
+      "houseNumber": "5/6",
+      "flatsCount": 1,
+      "headName": "5-uy, 6-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 6-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-5",
+          "name": "5-uy, 6-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-5",
+      "osmId": "way-548279029",
+      "houseNumber": "5/5",
+      "flatsCount": 1,
+      "headName": "5-uy, 5-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 5-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-4",
+          "name": "5-uy, 5-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-4",
+      "osmId": "way-548279029",
+      "houseNumber": "5/4",
+      "flatsCount": 1,
+      "headName": "5-uy, 4-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 4-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-3",
+          "name": "5-uy, 4-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-3",
+      "osmId": "way-548279029",
+      "houseNumber": "5/3",
+      "flatsCount": 1,
+      "headName": "5-uy, 3-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 3-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-2",
+          "name": "5-uy, 3-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-2",
+      "osmId": "way-548279029",
+      "houseNumber": "5/2",
+      "flatsCount": 1,
+      "headName": "5-uy, 2-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 2-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-1",
+          "name": "5-uy, 2-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279029-apt-1",
+      "osmId": "way-548279029",
+      "houseNumber": "5/1",
+      "flatsCount": 1,
+      "headName": "5-uy, 1-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 1-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.216672,
+      "lng": 69.210949,
+      "members": [
+        {
+          "id": "m-1796461224021-0",
+          "name": "5-uy, 1-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-50",
+      "osmId": "way-548279031",
+      "houseNumber": "5/50",
+      "flatsCount": 1,
+      "headName": "5-uy, 50-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 50-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-49",
+          "name": "5-uy, 50-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-49",
+      "osmId": "way-548279031",
+      "houseNumber": "5/49",
+      "flatsCount": 1,
+      "headName": "5-uy, 49-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 49-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-48",
+          "name": "5-uy, 49-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-48",
+      "osmId": "way-548279031",
+      "houseNumber": "5/48",
+      "flatsCount": 1,
+      "headName": "5-uy, 48-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 48-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-47",
+          "name": "5-uy, 48-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-47",
+      "osmId": "way-548279031",
+      "houseNumber": "5/47",
+      "flatsCount": 1,
+      "headName": "5-uy, 47-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 47-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-46",
+          "name": "5-uy, 47-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-46",
+      "osmId": "way-548279031",
+      "houseNumber": "5/46",
+      "flatsCount": 1,
+      "headName": "5-uy, 46-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 46-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-45",
+          "name": "5-uy, 46-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-45",
+      "osmId": "way-548279031",
+      "houseNumber": "5/45",
+      "flatsCount": 1,
+      "headName": "5-uy, 45-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 45-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-44",
+          "name": "5-uy, 45-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-44",
+      "osmId": "way-548279031",
+      "houseNumber": "5/44",
+      "flatsCount": 1,
+      "headName": "5-uy, 44-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 44-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-43",
+          "name": "5-uy, 44-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-43",
+      "osmId": "way-548279031",
+      "houseNumber": "5/43",
+      "flatsCount": 1,
+      "headName": "5-uy, 43-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 43-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-42",
+          "name": "5-uy, 43-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-42",
+      "osmId": "way-548279031",
+      "houseNumber": "5/42",
+      "flatsCount": 1,
+      "headName": "5-uy, 42-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 42-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-41",
+          "name": "5-uy, 42-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-41",
+      "osmId": "way-548279031",
+      "houseNumber": "5/41",
+      "flatsCount": 1,
+      "headName": "5-uy, 41-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 41-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-40",
+          "name": "5-uy, 41-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-40",
+      "osmId": "way-548279031",
+      "houseNumber": "5/40",
+      "flatsCount": 1,
+      "headName": "5-uy, 40-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 40-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-39",
+          "name": "5-uy, 40-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-39",
+      "osmId": "way-548279031",
+      "houseNumber": "5/39",
+      "flatsCount": 1,
+      "headName": "5-uy, 39-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 39-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-38",
+          "name": "5-uy, 39-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-38",
+      "osmId": "way-548279031",
+      "houseNumber": "5/38",
+      "flatsCount": 1,
+      "headName": "5-uy, 38-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 38-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-37",
+          "name": "5-uy, 38-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-37",
+      "osmId": "way-548279031",
+      "houseNumber": "5/37",
+      "flatsCount": 1,
+      "headName": "5-uy, 37-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 37-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-36",
+          "name": "5-uy, 37-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-36",
+      "osmId": "way-548279031",
+      "houseNumber": "5/36",
+      "flatsCount": 1,
+      "headName": "5-uy, 36-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 36-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-35",
+          "name": "5-uy, 36-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-35",
+      "osmId": "way-548279031",
+      "houseNumber": "5/35",
+      "flatsCount": 1,
+      "headName": "5-uy, 35-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 35-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-34",
+          "name": "5-uy, 35-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-34",
+      "osmId": "way-548279031",
+      "houseNumber": "5/34",
+      "flatsCount": 1,
+      "headName": "5-uy, 34-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 34-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-33",
+          "name": "5-uy, 34-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-33",
+      "osmId": "way-548279031",
+      "houseNumber": "5/33",
+      "flatsCount": 1,
+      "headName": "5-uy, 33-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 33-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-32",
+          "name": "5-uy, 33-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-32",
+      "osmId": "way-548279031",
+      "houseNumber": "5/32",
+      "flatsCount": 1,
+      "headName": "5-uy, 32-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 32-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-31",
+          "name": "5-uy, 32-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-31",
+      "osmId": "way-548279031",
+      "houseNumber": "5/31",
+      "flatsCount": 1,
+      "headName": "5-uy, 31-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 31-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-30",
+          "name": "5-uy, 31-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-30",
+      "osmId": "way-548279031",
+      "houseNumber": "5/30",
+      "flatsCount": 1,
+      "headName": "5-uy, 30-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 30-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-29",
+          "name": "5-uy, 30-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-29",
+      "osmId": "way-548279031",
+      "houseNumber": "5/29",
+      "flatsCount": 1,
+      "headName": "5-uy, 29-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 29-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-28",
+          "name": "5-uy, 29-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-28",
+      "osmId": "way-548279031",
+      "houseNumber": "5/28",
+      "flatsCount": 1,
+      "headName": "5-uy, 28-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 28-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-27",
+          "name": "5-uy, 28-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-27",
+      "osmId": "way-548279031",
+      "houseNumber": "5/27",
+      "flatsCount": 1,
+      "headName": "5-uy, 27-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 27-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-26",
+          "name": "5-uy, 27-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-26",
+      "osmId": "way-548279031",
+      "houseNumber": "5/26",
+      "flatsCount": 1,
+      "headName": "5-uy, 26-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 26-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-25",
+          "name": "5-uy, 26-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-25",
+      "osmId": "way-548279031",
+      "houseNumber": "5/25",
+      "flatsCount": 1,
+      "headName": "5-uy, 25-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 25-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-24",
+          "name": "5-uy, 25-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-24",
+      "osmId": "way-548279031",
+      "houseNumber": "5/24",
+      "flatsCount": 1,
+      "headName": "5-uy, 24-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 24-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-23",
+          "name": "5-uy, 24-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-23",
+      "osmId": "way-548279031",
+      "houseNumber": "5/23",
+      "flatsCount": 1,
+      "headName": "5-uy, 23-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 23-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-22",
+          "name": "5-uy, 23-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-22",
+      "osmId": "way-548279031",
+      "houseNumber": "5/22",
+      "flatsCount": 1,
+      "headName": "5-uy, 22-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 22-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-21",
+          "name": "5-uy, 22-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-21",
+      "osmId": "way-548279031",
+      "houseNumber": "5/21",
+      "flatsCount": 1,
+      "headName": "5-uy, 21-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 21-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-20",
+          "name": "5-uy, 21-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-20",
+      "osmId": "way-548279031",
+      "houseNumber": "5/20",
+      "flatsCount": 1,
+      "headName": "5-uy, 20-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 20-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-19",
+          "name": "5-uy, 20-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-19",
+      "osmId": "way-548279031",
+      "houseNumber": "5/19",
+      "flatsCount": 1,
+      "headName": "5-uy, 19-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 19-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-18",
+          "name": "5-uy, 19-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-18",
+      "osmId": "way-548279031",
+      "houseNumber": "5/18",
+      "flatsCount": 1,
+      "headName": "5-uy, 18-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 18-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-17",
+          "name": "5-uy, 18-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-17",
+      "osmId": "way-548279031",
+      "houseNumber": "5/17",
+      "flatsCount": 1,
+      "headName": "5-uy, 17-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 17-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-16",
+          "name": "5-uy, 17-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-16",
+      "osmId": "way-548279031",
+      "houseNumber": "5/16",
+      "flatsCount": 1,
+      "headName": "5-uy, 16-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 16-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-15",
+          "name": "5-uy, 16-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-15",
+      "osmId": "way-548279031",
+      "houseNumber": "5/15",
+      "flatsCount": 1,
+      "headName": "5-uy, 15-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 15-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-14",
+          "name": "5-uy, 15-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-14",
+      "osmId": "way-548279031",
+      "houseNumber": "5/14",
+      "flatsCount": 1,
+      "headName": "5-uy, 14-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 14-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-13",
+          "name": "5-uy, 14-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-13",
+      "osmId": "way-548279031",
+      "houseNumber": "5/13",
+      "flatsCount": 1,
+      "headName": "5-uy, 13-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 13-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-12",
+          "name": "5-uy, 13-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-12",
+      "osmId": "way-548279031",
+      "houseNumber": "5/12",
+      "flatsCount": 1,
+      "headName": "5-uy, 12-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 12-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-11",
+          "name": "5-uy, 12-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-11",
+      "osmId": "way-548279031",
+      "houseNumber": "5/11",
+      "flatsCount": 1,
+      "headName": "5-uy, 11-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 11-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-10",
+          "name": "5-uy, 11-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-10",
+      "osmId": "way-548279031",
+      "houseNumber": "5/10",
+      "flatsCount": 1,
+      "headName": "5-uy, 10-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 10-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-9",
+          "name": "5-uy, 10-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-9",
+      "osmId": "way-548279031",
+      "houseNumber": "5/9",
+      "flatsCount": 1,
+      "headName": "5-uy, 9-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 9-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-8",
+          "name": "5-uy, 9-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-8",
+      "osmId": "way-548279031",
+      "houseNumber": "5/8",
+      "flatsCount": 1,
+      "headName": "5-uy, 8-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 8-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-7",
+          "name": "5-uy, 8-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-7",
+      "osmId": "way-548279031",
+      "houseNumber": "5/7",
+      "flatsCount": 1,
+      "headName": "5-uy, 7-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 7-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-6",
+          "name": "5-uy, 7-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-6",
+      "osmId": "way-548279031",
+      "houseNumber": "5/6",
+      "flatsCount": 1,
+      "headName": "5-uy, 6-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 6-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-5",
+          "name": "5-uy, 6-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-5",
+      "osmId": "way-548279031",
+      "houseNumber": "5/5",
+      "flatsCount": 1,
+      "headName": "5-uy, 5-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 5-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-4",
+          "name": "5-uy, 5-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-4",
+      "osmId": "way-548279031",
+      "houseNumber": "5/4",
+      "flatsCount": 1,
+      "headName": "5-uy, 4-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 4-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-3",
+          "name": "5-uy, 4-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-3",
+      "osmId": "way-548279031",
+      "houseNumber": "5/3",
+      "flatsCount": 1,
+      "headName": "5-uy, 3-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 3-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-2",
+          "name": "5-uy, 3-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-2",
+      "osmId": "way-548279031",
+      "houseNumber": "5/2",
+      "flatsCount": 1,
+      "headName": "5-uy, 2-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 2-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-1",
+          "name": "5-uy, 2-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "way-548279031-apt-1",
+      "osmId": "way-548279031",
+      "houseNumber": "5/1",
+      "flatsCount": 1,
+      "headName": "5-uy, 1-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-uy, 1-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217018,
+      "lng": 69.210903,
+      "members": [
+        {
+          "id": "m-1796461190620-0",
+          "name": "5-uy, 1-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
     {
       "id": "manual-1796461075842-apt-50",
       "osmId": "manual-1796461075842",
