@@ -1,0 +1,278 @@
+{
+  "texts": {
+    "mfyTitle": "Toshkent sh., Yangihayot tumani, “Humo” MFY",
+    "mfySub": "Yo‘ldosh-6 / Yangihayot-6 massivi • 4 ta sektor",
+    "headerMainTitle": "“Humo” MFY Raqamli Boshqaruv va GIS Ekotizimi",
+    "kpiHouseholds": "742",
+    "kpiHouseholdsSub": "100% GIS xaritada raqamlashtirilgan",
+    "kpiP2B": "148",
+    "kpiP2BSub": "Mikrokorxonaga o‘tish sur’ati: 2.0x",
+    "kpiIncomeGrowth": "+21.4%",
+    "kpiIncomeSub": "O‘rtacha xonadon daromadi: 7.8 mln so‘m",
+    "kpiNplDrop": "-28.5%",
+    "kpiNplSub": "Kafillik & Muqobil skoring samarasi",
+    "qualSurvive": "92%",
+    "qualTurnover": "78%",
+    "qualJobs": "86%",
+    "qualGuarantee": "14.5%"
+  },
+  "mapConfig": {
+    "hqName": "HUMO MFY SHTABI",
+    "hqLat": 41.216112,
+    "hqLng": 69.210112,
+    "redBoundary": [
+      [
+        41.2186,
+        69.2016
+      ],
+      [
+        41.2192,
+        69.2065
+      ],
+      [
+        41.2184,
+        69.2114
+      ],
+      [
+        41.2148,
+        69.2124
+      ],
+      [
+        41.2112,
+        69.2108
+      ],
+      [
+        41.2108,
+        69.2058
+      ],
+      [
+        41.2116,
+        69.2012
+      ],
+      [
+        41.2152,
+        69.2004
+      ]
+    ],
+    "sectors": [
+      {
+        "id": "1-Sektor",
+        "name": "1-Sektor (Shimoli-G‘arb)",
+        "title": "Tikuvchilik & Trikotaj",
+        "leader": "Xolmatova Shahnoza Akmalovna",
+        "streets": "Yo‘ldosh-6 (1–15 uylar), Bog‘ishamol",
+        "households": 192,
+        "p2bTarget": 42,
+        "growth": 24,
+        "color": "#10B981",
+        "coords": [
+          [
+            41.2186,
+            69.2016
+          ],
+          [
+            41.2192,
+            69.2064
+          ],
+          [
+            41.215,
+            69.2064
+          ],
+          [
+            41.2152,
+            69.2004
+          ]
+        ]
+      },
+      {
+        "id": "2-Sektor",
+        "name": "2-Sektor (Shimoli-Sharq)",
+        "title": "Savdo & Servis P2B",
+        "leader": "Ismoilov Bekzod Farhodovich",
+        "streets": "Yo‘ldosh-6 (16–30 uylar), Navbahor",
+        "households": 185,
+        "p2bTarget": 38,
+        "growth": 21,
+        "color": "#38BDF8",
+        "coords": [
+          [
+            41.2192,
+            69.2064
+          ],
+          [
+            41.2184,
+            69.2114
+          ],
+          [
+            41.2148,
+            69.2124
+          ],
+          [
+            41.215,
+            69.2064
+          ]
+        ]
+      },
+      {
+        "id": "3-Sektor",
+        "name": "3-Sektor (Janubi-G‘arb)",
+        "title": "Issiqxona & Tomorqa",
+        "leader": "Qodirova Madina Shuhratovna",
+        "streets": "Qo‘rg‘ontepa ko‘chasi, Guliston",
+        "households": 178,
+        "p2bTarget": 32,
+        "growth": 19,
+        "color": "#F59E0B",
+        "coords": [
+          [
+            41.2152,
+            69.2004
+          ],
+          [
+            41.215,
+            69.2064
+          ],
+          [
+            41.2108,
+            69.2058
+          ],
+          [
+            41.2116,
+            69.2012
+          ]
+        ]
+      },
+      {
+        "id": "4-Sektor",
+        "name": "4-Sektor (Janubi-Sharq)",
+        "title": "IT, Logistika & Hunarmand",
+        "leader": "Nazarov Dostonbek Ulug‘bekovich",
+        "streets": "Shokirariq ko‘chasi, Yangihayot-6",
+        "households": 187,
+        "p2bTarget": 36,
+        "growth": 26,
+        "color": "#A855F7",
+        "coords": [
+          [
+            41.215,
+            69.2064
+          ],
+          [
+            41.2148,
+            69.2124
+          ],
+          [
+            41.2112,
+            69.2108
+          ],
+          [
+            41.2108,
+            69.2058
+          ]
+        ]
+      }
+    ]
+  },
+  "customBuildings": {},
+  "hiddenBuildings": [
+    "humo-bldg-2",
+    "humo-bldg-6",
+    "humo-bldg-1",
+    "humo-bldg-4",
+    "humo-bldg-13",
+    "humo-bldg-14",
+    "humo-bldg-10",
+    "humo-bldg-12",
+    "humo-bldg-9",
+    "humo-bldg-7",
+    "humo-bldg-5",
+    "humo-bldg-3",
+    "humo-bldg-8",
+    "humo-bldg-11"
+  ],
+  "seniorsAndLeaders": [
+    {
+      "id": "SL-1",
+      "type": "Uy boshi",
+      "fullName": "Karimov Sardor Bahodirovich",
+      "houseInfo": "Yo‘ldosh-6, 12-uy",
+      "sector": "1-Sektor",
+      "phone": "+998 90 111-22-33"
+    },
+    {
+      "id": "SL-2",
+      "type": "Uy boshi",
+      "fullName": "Raximova Gulnora Tohirovna",
+      "houseInfo": "Yo‘ldosh-6, 24A-uy (Ko‘p qavatli)",
+      "sector": "2-Sektor",
+      "phone": "+998 90 222-33-44"
+    },
+    {
+      "id": "SL-3",
+      "type": "Nuroniy",
+      "fullName": "Abdurahmonov Otabek hoji",
+      "houseInfo": "Qo‘rg‘ontepa ko‘chasi, 7-uy",
+      "sector": "3-Sektor",
+      "phone": "+998 91 333-44-55"
+    },
+    {
+      "id": "SL-4",
+      "type": "Nuroniy",
+      "fullName": "Sulaymonova Oynisa aya",
+      "houseInfo": "Shokirariq ko‘chasi, 38-uy",
+      "sector": "4-Sektor",
+      "phone": "+998 93 444-55-66"
+    }
+  ],
+  "families": [],
+  "team": [
+    {
+      "role": "Hokim yordamchisi",
+      "name": "Po‘latov Mahkambek Abduvali o‘g‘li",
+      "phone": "+998 90 123-45-67",
+      "focus": "P2B loyihalar & Sifat KPI"
+    },
+    {
+      "role": "MFY Raisi",
+      "name": "Mamatqulov Shavkat Rustamovich",
+      "phone": "+998 90 234-56-78",
+      "focus": "Hududiy muvofiqlashtirish"
+    },
+    {
+      "role": "Mahalla bankiri",
+      "name": "Ismoilov Bekzod Farhodovich",
+      "phone": "+998 91 345-67-89",
+      "focus": "Muqobil skoring & Kredit/Kafillik"
+    },
+    {
+      "role": "Yoshlar yetakchisi",
+      "name": "Nazarov Dostonbek Ulug‘bekovich",
+      "phone": "+998 93 456-78-90",
+      "focus": "IT, kasb-hunar & Startap"
+    },
+    {
+      "role": "Xotin-qizlar faoli",
+      "name": "Xolmatova Shahnoza Akmalovna",
+      "phone": "+998 94 567-89-01",
+      "focus": "Ayollar tadbirkorligi & Subsidiya"
+    },
+    {
+      "role": "Ijtimoiy xodim",
+      "name": "Qodirova Madina Shuhratovna",
+      "phone": "+998 95 678-90-12",
+      "focus": "1-toifa oilalar reabilitatsiyasi"
+    },
+    {
+      "role": "Soliq inspektori",
+      "name": "Usmonov Sanjar Dilshodovich",
+      "phone": "+998 97 789-01-23",
+      "focus": "Tovar aylanmasi & Legallashuv"
+    },
+    {
+      "role": "Profilaktika inspektori",
+      "name": "Ergashev Jamshid Kamolovich",
+      "phone": "+998 99 890-12-34",
+      "focus": "Xavfsiz mahalla muhiti"
+    }
+  ]
+}
