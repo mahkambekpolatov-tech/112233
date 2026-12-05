@@ -184,6 +184,418 @@
       "lat": 41.215421,
       "lng": 69.210353,
       "apartments": []
+    },
+    "manual-1796461075842": {
+      "houseNumber": "Modern city",
+      "flatsCount": 2400,
+      "sector": "2-Sektor",
+      "category": "manual",
+      "headName": "Xonadon #Modern city egasi",
+      "address": "Yo‘ldosh-6 massivi",
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "apartments": [
+        {
+          "aptNum": "1",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": true,
+          "isSenior": false
+        },
+        {
+          "aptNum": "2",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "3",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "4",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "5",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "6",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "7",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "8",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "9",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "10",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "11",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "12",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "13",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "14",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "15",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "16",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "17",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "18",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "19",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "20",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "21",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "22",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "23",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "24",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "25",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "26",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "27",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "28",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "29",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "30",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "31",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "32",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "33",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "34",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "35",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "36",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "37",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "38",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "39",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "40",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "41",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "42",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "43",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "44",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "45",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "46",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "47",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "48",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "49",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        },
+        {
+          "aptNum": "50",
+          "headName": "",
+          "phone": "",
+          "category": "manual",
+          "isHouseLeader": false,
+          "isSenior": false
+        }
+      ]
     }
   },
   "hiddenBuildings": [
@@ -862,7 +1274,1258 @@
       "phone": "+998 93 444-55-66"
     }
   ],
-  "families": [],
+  "families": [
+    {
+      "id": "manual-1796461075842-apt-50",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/50",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 50-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 50-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-49",
+          "name": "Modern city-uy, 50-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-49",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/49",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 49-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 49-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-48",
+          "name": "Modern city-uy, 49-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-48",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/48",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 48-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 48-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-47",
+          "name": "Modern city-uy, 48-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-47",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/47",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 47-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 47-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-46",
+          "name": "Modern city-uy, 47-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-46",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/46",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 46-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 46-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-45",
+          "name": "Modern city-uy, 46-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-45",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/45",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 45-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 45-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-44",
+          "name": "Modern city-uy, 45-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-44",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/44",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 44-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 44-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-43",
+          "name": "Modern city-uy, 44-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-43",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/43",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 43-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 43-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-42",
+          "name": "Modern city-uy, 43-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-42",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/42",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 42-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 42-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-41",
+          "name": "Modern city-uy, 42-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-41",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/41",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 41-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 41-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-40",
+          "name": "Modern city-uy, 41-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-40",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/40",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 40-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 40-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-39",
+          "name": "Modern city-uy, 40-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-39",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/39",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 39-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 39-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-38",
+          "name": "Modern city-uy, 39-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-38",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/38",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 38-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 38-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-37",
+          "name": "Modern city-uy, 38-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-37",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/37",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 37-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 37-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-36",
+          "name": "Modern city-uy, 37-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-36",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/36",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 36-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 36-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-35",
+          "name": "Modern city-uy, 36-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-35",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/35",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 35-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 35-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-34",
+          "name": "Modern city-uy, 35-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-34",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/34",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 34-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 34-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-33",
+          "name": "Modern city-uy, 34-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-33",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/33",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 33-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 33-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-32",
+          "name": "Modern city-uy, 33-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-32",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/32",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 32-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 32-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-31",
+          "name": "Modern city-uy, 32-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-31",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/31",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 31-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 31-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-30",
+          "name": "Modern city-uy, 31-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-30",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/30",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 30-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 30-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-29",
+          "name": "Modern city-uy, 30-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-29",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/29",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 29-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 29-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-28",
+          "name": "Modern city-uy, 29-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-28",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/28",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 28-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 28-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-27",
+          "name": "Modern city-uy, 28-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-27",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/27",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 27-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 27-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-26",
+          "name": "Modern city-uy, 27-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-26",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/26",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 26-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 26-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-25",
+          "name": "Modern city-uy, 26-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-25",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/25",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 25-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 25-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-24",
+          "name": "Modern city-uy, 25-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-24",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/24",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 24-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 24-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-23",
+          "name": "Modern city-uy, 24-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-23",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/23",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 23-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 23-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-22",
+          "name": "Modern city-uy, 23-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-22",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/22",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 22-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 22-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-21",
+          "name": "Modern city-uy, 22-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-21",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/21",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 21-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 21-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-20",
+          "name": "Modern city-uy, 21-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-20",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/20",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 20-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 20-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-19",
+          "name": "Modern city-uy, 20-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-19",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/19",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 19-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 19-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-18",
+          "name": "Modern city-uy, 19-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-18",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/18",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 18-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 18-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-17",
+          "name": "Modern city-uy, 18-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-17",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/17",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 17-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 17-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-16",
+          "name": "Modern city-uy, 17-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-16",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/16",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 16-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 16-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-15",
+          "name": "Modern city-uy, 16-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-15",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/15",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 15-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 15-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-14",
+          "name": "Modern city-uy, 15-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-14",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/14",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 14-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 14-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-13",
+          "name": "Modern city-uy, 14-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-13",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/13",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 13-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 13-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-12",
+          "name": "Modern city-uy, 13-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-12",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/12",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 12-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 12-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-11",
+          "name": "Modern city-uy, 12-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-11",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/11",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 11-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 11-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-10",
+          "name": "Modern city-uy, 11-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-10",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/10",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 10-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 10-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-9",
+          "name": "Modern city-uy, 10-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-9",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/9",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 9-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 9-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-8",
+          "name": "Modern city-uy, 9-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-8",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/8",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 8-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 8-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-7",
+          "name": "Modern city-uy, 8-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-7",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/7",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 7-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 7-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-6",
+          "name": "Modern city-uy, 7-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-6",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/6",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 6-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 6-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-5",
+          "name": "Modern city-uy, 6-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-5",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/5",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 5-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 5-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-4",
+          "name": "Modern city-uy, 5-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-4",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/4",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 4-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 4-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-3",
+          "name": "Modern city-uy, 4-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-3",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/3",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 3-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 3-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-2",
+          "name": "Modern city-uy, 3-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-2",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/2",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 2-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 2-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-1",
+          "name": "Modern city-uy, 2-xonadon",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "manual-1796461075842-apt-1",
+      "osmId": "manual-1796461075842",
+      "houseNumber": "Modern city/1",
+      "flatsCount": 1,
+      "headName": "Modern city-uy, 1-xonadon",
+      "address": "Yo‘ldosh-6 massivi, 1-xonadon",
+      "sector": "2-Sektor",
+      "category": "manual",
+      "baseIncomeMln": 2.6,
+      "altScore": 750,
+      "lat": 41.217707,
+      "lng": 69.210209,
+      "members": [
+        {
+          "id": "m-1796461153089-0",
+          "name": "Modern city-uy, 1-xonadon",
+          "role": "Uy boshi",
+          "aiSolution": "Xonadonbay manzilli daromad oshirish dasturi",
+          "owner": "Hokim yordamchisi",
+          "expectedIncomeMln": 3.5,
+          "status": "pending"
+        }
+      ]
+    }
+  ],
   "team": [
     {
       "role": "Hokim yordamchisi",
