@@ -1481,9 +1481,9 @@
         },
         {
           "aptNum": "23",
-          "headName": "",
+          "headName": "fayziyeva d",
           "phone": "",
-          "category": "manual",
+          "category": "border",
           "isHouseLeader": false,
           "isSenior": false
         },
@@ -1981,70 +1981,6 @@
         },
         {
           "aptNum": "42",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "43",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "44",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "45",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "46",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "47",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "48",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "49",
-          "headName": "",
-          "phone": "",
-          "category": "manual",
-          "isHouseLeader": false,
-          "isSenior": false
-        },
-        {
-          "aptNum": "50",
           "headName": "",
           "phone": "",
           "category": "manual",
@@ -14249,10 +14185,10 @@
       "osmId": "way-548279033",
       "houseNumber": "6/23",
       "flatsCount": 1,
-      "headName": "6-uy, 23-xonadon",
+      "headName": "fayziyeva d",
       "address": "Yo‘ldosh-6 massivi, 6-uy, 23-xonadon",
       "sector": "2-Sektor",
-      "category": "manual",
+      "category": "border",
       "baseIncomeMln": 2.6,
       "altScore": 750,
       "lat": 41.216199,
