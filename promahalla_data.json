@@ -4076,6 +4076,17 @@
           "isSenior": false
         }
       ]
+    },
+    "way-1454244555": {
+      "houseNumber": "33",
+      "flatsCount": 224,
+      "sector": "1-Sektor",
+      "category": "p2b",
+      "headName": "Xonadon #33 egasi",
+      "address": "Yo‘ldosh-6 massivi, -uy",
+      "lat": 41.216706,
+      "lng": 69.208829,
+      "apartments": []
     }
   },
   "hiddenBuildings": [
@@ -4755,6 +4766,31 @@
     }
   ],
   "families": [
+    {
+      "id": "HM-809",
+      "osmId": "way-1454244555",
+      "houseNumber": "33",
+      "flatsCount": 224,
+      "headName": "Xonadon #33 egasi",
+      "address": "Yo‘ldosh-6 massivi, -uy",
+      "sector": "1-Sektor",
+      "category": "p2b",
+      "baseIncomeMln": 2.5,
+      "altScore": 745,
+      "lat": 41.216706,
+      "lng": 69.208829,
+      "members": [
+        {
+          "id": "m-1798552171658",
+          "name": "Xonadon #33 egasi",
+          "role": "Oila boshlig‘i",
+          "aiSolution": "Mahalla ixtisoslashuvi asosida P2B tadbirkorlik va imtiyozli kredit paketi",
+          "owner": "Hokim yordamchisi & Mahalla bankiri",
+          "expectedIncomeMln": 3.8,
+          "status": "pending"
+        }
+      ]
+    },
     {
       "id": "way-617589450-apt-50",
       "osmId": "way-617589450",
